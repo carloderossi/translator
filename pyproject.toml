@@ -1,0 +1,23 @@
+[project]
+name = "afl-env"
+version = "0.1.0"
+description = "Local environment for Foundry Local with WinML and OpenAI"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "foundry-local-sdk-winml",
+    "openai",
+    "pyaudio>=0.2.14",
+    "openai",
+    "langchain-openai",
+    "langchain-core"
+]
+
+[tool.uv]
+# valid options:
+#   first-index
+#   unsafe-any-match
+#   unsafe-first-match
+#   unsafe-best-match
+index-strategy = "first-index"
